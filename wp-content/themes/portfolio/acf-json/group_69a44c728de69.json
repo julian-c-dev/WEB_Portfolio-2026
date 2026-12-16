@@ -228,6 +228,24 @@
                             "default_value": "",
                             "allow_in_bindings": 0,
                             "placeholder": ""
+                        },
+                        {
+                            "key": "field_6960a1b2c3d4e",
+                            "label": "WordPress.org",
+                            "name": "wordpress_org",
+                            "aria-label": "",
+                            "type": "url",
+                            "instructions": "WordPress.org profile URL, e.g. https://profiles.wordpress.org/username",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": ""
                         }
                     ]
                 },
@@ -292,5 +310,5 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "modified": 1772377774
+    "modified": 1797414193
 }

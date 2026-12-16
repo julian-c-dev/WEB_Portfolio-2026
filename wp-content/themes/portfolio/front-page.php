@@ -17,6 +17,7 @@ $footer       = $settings['footer'] ?? '';
 $github_url   = $settings['social_media']['github'] ?? '';
 $linkedin_url = $settings['social_media']['linkedin'] ?? '';
 $codepen_url  = $settings['social_media']['codepen'] ?? '';
+$wporg_url    = $settings['social_media']['wordpress_org'] ?? '';
 ?>
 
 <div class="portfolio-wrapper bg-slate-900 min-h-screen">
@@ -103,6 +104,16 @@ $codepen_url  = $settings['social_media']['codepen'] ?? '';
 				class="text-slate-400 hover:text-white transition-colors"
 				aria-label="CodePen">
 				<?php echo portfolio_2026_svgs( 'codepen', 'w-6 h-6' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+			</a>
+			<?php endif; ?>
+
+			<?php if ( $wporg_url ) : ?>
+			<a href="<?php echo esc_url( $wporg_url ); ?>"
+				target="_blank"
+				rel="noopener noreferrer"
+				class="text-slate-400 hover:text-white transition-colors"
+				aria-label="WordPress.org">
+				<?php echo portfolio_2026_svgs( 'wordpress', 'w-6 h-6' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 			</a>
 			<?php endif; ?>
 

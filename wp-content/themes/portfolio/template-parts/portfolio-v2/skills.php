@@ -10,6 +10,7 @@ $family_order = array( 'amber', 'orange', 'sky', 'violet', 'teal', 'slate' );
 
 // Predefined category order (matches taxonomy term slugs).
 $category_order = array(
+	'design-ux',
 	'programming-languages',
 	'frameworks-libraries',
 	'wordpress-development',

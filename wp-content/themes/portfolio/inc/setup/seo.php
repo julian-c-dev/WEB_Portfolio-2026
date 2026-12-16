@@ -29,6 +29,7 @@ function portfolio_2026_seo_head() {
 					$settings['social_media']['github'] ?? '',
 					$settings['social_media']['linkedin'] ?? '',
 					$settings['social_media']['codepen'] ?? '',
+					$settings['social_media']['wordpress_org'] ?? '',
 				)
 			)
 		);
